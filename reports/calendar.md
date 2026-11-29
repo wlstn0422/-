@@ -9,11 +9,12 @@
 | <span class="off">1</span> | <span class="off">2</span> | <span class="off">3</span> | <span class="off">4</span> | <span class="off">5</span> | <span class="off">6</span> | <span class="off">7</span> |
 | <span class="off">8</span> | <span class="off">9</span> | <span class="off">10</span> | <span class="off">11</span> | <span class="off">12</span> | <span class="off">13</span> | <span class="off">14</span> |
 | <span class="off">15</span> | <span class="off">16</span> | <span class="off">17</span> | <span class="off">18</span> | <span class="off">19</span> | [20](daily/2026/2026-11-20.md) | [21](daily/2026/2026-11-21.md)<br>[복습](weekly/2026-W47.md) |
-| [22](daily/2026/2026-11-22.md) | [23](daily/2026/2026-11-23.md) | [24](daily/2026/2026-11-24.md) | [25](daily/2026/2026-11-25.md) | [26](daily/2026/2026-11-26.md) | **[27](daily/2026/2026-11-27.md)** | <span class="off">28</span><br>[복습](weekly/2026-W48.md) |
-| <span class="off">29</span> | <span class="off">30</span> |   |   |   |   |   |
+| [22](daily/2026/2026-11-22.md) | [23](daily/2026/2026-11-23.md) | [24](daily/2026/2026-11-24.md) | [25](daily/2026/2026-11-25.md) | [26](daily/2026/2026-11-26.md) | [27](daily/2026/2026-11-27.md) | <span class="off">28</span><br>[복습](weekly/2026-W48.md) |
+| <span class="off">29</span> | **[30](daily/2026/2026-11-30.md)** |   |   |   |   |   |
 
 <details markdown="1"><summary>11월 노트 한 줄 요약</summary>
 
+- [30일(월)](daily/2026/2026-11-30.md): 예산안 처리 시한 이틀 앞으로…여야, ‘미래대응기금’ 놓고 막판 대치
 - [27일(금)](daily/2026/2026-11-27.md): 한은, 기준금리 3.25%로 인상…반도체 호황 속 가계·기업 이자 부담 커진다
 - [26일(목)](daily/2026/2026-11-26.md): 美 '과잉생산 관세' 발표 예고…"한국엔 15% 상한 유지"
 - [25일(수)](daily/2026/2026-11-25.md): 골드만삭스 “내년 한은 기준금리 3.5%가 상단…달러당 원화값은 1280원”
