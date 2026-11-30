@@ -2,6 +2,22 @@
 
 날짜를 누르면 그날의 노트가 열린다. 굵게 표시된 날짜가 가장 최근 노트이고, 토요일의 '복습'은 한 주를 정리한 주간 복습 노트이다.
 
+## 2026년 12월
+
+| 일 | 월 | 화 | 수 | 목 | 금 | 토 |
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|   |   | **[1](daily/2026/2026-12-01.md)** | <span class="off">2</span> | <span class="off">3</span> | <span class="off">4</span> | <span class="off">5</span> |
+| <span class="off">6</span> | <span class="off">7</span> | <span class="off">8</span> | <span class="off">9</span> | <span class="off">10</span> | <span class="off">11</span> | <span class="off">12</span> |
+| <span class="off">13</span> | <span class="off">14</span> | <span class="off">15</span> | <span class="off">16</span> | <span class="off">17</span> | <span class="off">18</span> | <span class="off">19</span> |
+| <span class="off">20</span> | <span class="off">21</span> | <span class="off">22</span> | <span class="off">23</span> | <span class="off">24</span> | <span class="off">25</span> | <span class="off">26</span> |
+| <span class="off">27</span> | <span class="off">28</span> | <span class="off">29</span> | <span class="off">30</span> | <span class="off">31</span> |   |   |
+
+<details markdown="1"><summary>12월 노트 한 줄 요약</summary>
+
+- [1일(화)](daily/2026/2026-12-01.md): 美 엔비디아, 수출품 위치 추적 강화…보안 관리직 신설
+
+</details>
+
 ## 2026년 11월
 
 | 일 | 월 | 화 | 수 | 목 | 금 | 토 |
@@ -10,7 +26,7 @@
 | <span class="off">8</span> | <span class="off">9</span> | <span class="off">10</span> | <span class="off">11</span> | <span class="off">12</span> | <span class="off">13</span> | <span class="off">14</span> |
 | <span class="off">15</span> | <span class="off">16</span> | <span class="off">17</span> | <span class="off">18</span> | <span class="off">19</span> | [20](daily/2026/2026-11-20.md) | [21](daily/2026/2026-11-21.md)<br>[복습](weekly/2026-W47.md) |
 | [22](daily/2026/2026-11-22.md) | [23](daily/2026/2026-11-23.md) | [24](daily/2026/2026-11-24.md) | [25](daily/2026/2026-11-25.md) | [26](daily/2026/2026-11-26.md) | [27](daily/2026/2026-11-27.md) | <span class="off">28</span><br>[복습](weekly/2026-W48.md) |
-| <span class="off">29</span> | **[30](daily/2026/2026-11-30.md)** |   |   |   |   |   |
+| <span class="off">29</span> | [30](daily/2026/2026-11-30.md) |   |   |   |   |   |
 
 <details markdown="1"><summary>11월 노트 한 줄 요약</summary>
 
