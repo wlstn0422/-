@@ -6,7 +6,7 @@
 
 | 일 | 월 | 화 | 수 | 목 | 금 | 토 |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|   |   | **[1](daily/2026/2026-12-01.md)** | <span class="off">2</span> | <span class="off">3</span> | <span class="off">4</span> | <span class="off">5</span> |
+|   |   | [1](daily/2026/2026-12-01.md) | **[2](daily/2026/2026-12-02.md)** | <span class="off">3</span> | <span class="off">4</span> | <span class="off">5</span> |
 | <span class="off">6</span> | <span class="off">7</span> | <span class="off">8</span> | <span class="off">9</span> | <span class="off">10</span> | <span class="off">11</span> | <span class="off">12</span> |
 | <span class="off">13</span> | <span class="off">14</span> | <span class="off">15</span> | <span class="off">16</span> | <span class="off">17</span> | <span class="off">18</span> | <span class="off">19</span> |
 | <span class="off">20</span> | <span class="off">21</span> | <span class="off">22</span> | <span class="off">23</span> | <span class="off">24</span> | <span class="off">25</span> | <span class="off">26</span> |
@@ -14,6 +14,7 @@
 
 <details markdown="1"><summary>12월 노트 한 줄 요약</summary>
 
+- [2일(수)](daily/2026/2026-12-02.md): 예산안 처리 시한 D-day…여야, 162조 미래대응기금 놓고 막판 대치
 - [1일(화)](daily/2026/2026-12-01.md): 美 엔비디아, 수출품 위치 추적 강화…보안 관리직 신설
 
 </details>
