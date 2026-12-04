@@ -6,7 +6,7 @@
 
 | 일 | 월 | 화 | 수 | 목 | 금 | 토 |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|   |   | [1](daily/2026/2026-12-01.md) | [2](daily/2026/2026-12-02.md) | <span class="off">3</span> | **[4](daily/2026/2026-12-04.md)** | <span class="off">5</span> |
+|   |   | [1](daily/2026/2026-12-01.md) | [2](daily/2026/2026-12-02.md) | <span class="off">3</span> | **[4](daily/2026/2026-12-04.md)** | <span class="off">5</span><br>[복습](weekly/2026-W49.md) |
 | <span class="off">6</span> | <span class="off">7</span> | <span class="off">8</span> | <span class="off">9</span> | <span class="off">10</span> | <span class="off">11</span> | <span class="off">12</span> |
 | <span class="off">13</span> | <span class="off">14</span> | <span class="off">15</span> | <span class="off">16</span> | <span class="off">17</span> | <span class="off">18</span> | <span class="off">19</span> |
 | <span class="off">20</span> | <span class="off">21</span> | <span class="off">22</span> | <span class="off">23</span> | <span class="off">24</span> | <span class="off">25</span> | <span class="off">26</span> |
@@ -46,6 +46,7 @@
 
 ## 주간 복습
 
+- [2026년 12월 5일 주간 복습](weekly/2026-W49.md)
 - [2026년 11월 28일 주간 복습](weekly/2026-W48.md)
 - [2026년 11월 21일 주간 복습](weekly/2026-W47.md)
 
