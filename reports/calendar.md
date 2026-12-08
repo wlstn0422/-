@@ -7,13 +7,14 @@
 | 일 | 월 | 화 | 수 | 목 | 금 | 토 |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |   |   | [1](daily/2026/2026-12-01.md) | [2](daily/2026/2026-12-02.md) | <span class="off">3</span> | [4](daily/2026/2026-12-04.md) | <span class="off">5</span><br>[복습](weekly/2026-W49.md) |
-| <span class="off">6</span> | **[7](daily/2026/2026-12-07.md)** | <span class="off">8</span> | <span class="off">9</span> | <span class="off">10</span> | <span class="off">11</span> | <span class="off">12</span> |
+| <span class="off">6</span> | [7](daily/2026/2026-12-07.md) | **[8](daily/2026/2026-12-08.md)** | <span class="off">9</span> | <span class="off">10</span> | <span class="off">11</span> | <span class="off">12</span> |
 | <span class="off">13</span> | <span class="off">14</span> | <span class="off">15</span> | <span class="off">16</span> | <span class="off">17</span> | <span class="off">18</span> | <span class="off">19</span> |
 | <span class="off">20</span> | <span class="off">21</span> | <span class="off">22</span> | <span class="off">23</span> | <span class="off">24</span> | <span class="off">25</span> | <span class="off">26</span> |
 | <span class="off">27</span> | <span class="off">28</span> | <span class="off">29</span> | <span class="off">30</span> | <span class="off">31</span> |   |   |
 
 <details markdown="1"><summary>12월 노트 한 줄 요약</summary>
 
+- [8일(화)](daily/2026/2026-12-08.md): KT·엔비디아, '피지컬 AI 시대' 통신망 바꾼다…AI 6G 맞손
 - [7일(월)](daily/2026/2026-12-07.md): 트럼프 "금리 대폭 내려야"…인상 전망 속 연준 압박
 - [4일(금)](daily/2026/2026-12-04.md): 오픈AI 성장정체 우려에 휘청…코스피·코스닥 매도 사이드카
 - [2일(수)](daily/2026/2026-12-02.md): 예산안 처리 시한 D-day…여야, 162조 미래대응기금 놓고 막판 대치
