@@ -1,0 +1,820 @@
+{
+ "date": "2026-12-10",
+ "window": [
+  "2026-12-09",
+  "2026-12-09"
+ ],
+ "dart_status": "ok",
+ "key_cases": [
+  {
+   "type": "stock_acq",
+   "label": "타법인 주식 취득",
+   "corp_name": "삼성전자",
+   "stock_code": "005930",
+   "market": "유가증권",
+   "rcept_no": "20261209800009",
+   "rcept_dt": "20261209",
+   "report_nm": "타법인주식및출자증권취득결정(종속회사의주요경영사항)              ",
+   "amount": null,
+   "amount_label": null,
+   "notes": [],
+   "score": 19.0,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800009"
+  },
+  {
+   "type": "share_exchange",
+   "label": "주식교환·이전",
+   "corp_name": "롯데렌탈",
+   "stock_code": "089860",
+   "market": "유가증권",
+   "rcept_no": "20261209000166",
+   "rcept_dt": "20261209",
+   "report_nm": "[첨부정정]주요사항보고서(주식교환ㆍ이전결정)",
+   "amount": 1310611875654.0,
+   "amount_label": "대상회사 자산",
+   "notes": [],
+   "score": 15.0,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000166"
+  },
+  {
+   "type": "stock_trf",
+   "label": "타법인 주식 처분",
+   "corp_name": "케이알엠",
+   "stock_code": "093640",
+   "market": "코스닥",
+   "rcept_no": "20261209000370",
+   "rcept_dt": "20261209",
+   "report_nm": "주요사항보고서(타법인주식및출자증권양도결정)",
+   "amount": 19000000000.0,
+   "amount_label": "처분금액",
+   "notes": [],
+   "score": 13.5,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000370"
+  }
+ ],
+ "event_counts": {
+  "구조 개편(합병·분할·주식교환)": 1,
+  "M&A·지분·사업 양수도": 11,
+  "자본 거래(증자·감자·자사주·메자닌)": 25,
+  "실적·수주·주주환원": 38,
+  "부실·위험 신호": 2
+ },
+ "news": {
+  "거시경제": [
+   {
+    "title": "원/달러 환율, 미국 금리 인상에도 소폭 상승…1,321.2원",
+    "link": "https://www.yna.co.kr/view/AKR20261210153500002",
+    "source": "연합뉴스 경제",
+    "published": "2026-12-10T15:56:02+09:00",
+    "category": "macro",
+    "coverage": 16
+   },
+   {
+    "title": "연준 추가 긴축 예고에도 원·달러 환율 1.3원 상승…코스피 5300선 회복",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHeHZwWm9fUGd3d0t6UGU1SDFabEx1WlVLd1BDMHB2ZEhPZGVta3cybzlEZjRYRkxlWTRlQk5SNnFweGhiUU5QTUZuSHd1V25QVF9NZ2x4N2JJcWV0bWI2dms1aGw?oc=5",
+    "source": "베타뉴스",
+    "published": "2026-12-10T18:09:19+09:00",
+    "category": "macro",
+    "coverage": 5
+   },
+   {
+    "title": "매파 연준에도 엔/달러환율 소폭 하락…美장기금리 하락 영향",
+    "link": "https://www.yna.co.kr/view/AKR20261210086200073",
+    "source": "연합뉴스 마켓+",
+    "published": "2026-12-10T10:53:47+09:00",
+    "category": "macro",
+    "coverage": 2
+   }
+  ],
+  "글로벌 기업": [
+   {
+    "title": "엔비디아, 분기보고서 지각 제출…\"대만 배송 거액벌금 가능성\"(종합)",
+    "link": "https://www.yna.co.kr/view/AKR20261210025700009",
+    "source": "연합뉴스 마켓+",
+    "published": "2026-12-10T07:44:40+09:00",
+    "category": "global",
+    "coverage": 5
+   },
+   {
+    "title": "신동, 테슬라 안전장치 해제 모듈 소개 논란에 사과 \"법적 기준 몰랐다\"",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WYy1PSEREdDVaX0s3eXI4NnpDNVBoSThsZWEzemNOU3hCUzJXYjI1NThFZVFJejBwMWc5NUVXdVJ4RmhZZHJKNmtXNEZzNHRGS3BORWFDbUNodXdG?oc=5",
+    "source": "뉴스핌",
+    "published": "2026-12-10T15:19:00+09:00",
+    "category": "global",
+    "coverage": 5
+   },
+   {
+    "title": "엔비디아, 젠슨황 연봉 1달러로 삭감…미확정 주식보상 포기",
+    "link": "https://www.yna.co.kr/view/AKR20261210027300009",
+    "source": "연합뉴스 마켓+",
+    "published": "2026-12-10T07:39:37+09:00",
+    "category": "global",
+    "coverage": 4
+   }
+  ],
+  "ESG·에너지": [
+   {
+    "title": "강원랜드, 자원순환 실천 공로로 기후부 장관상",
+    "link": "https://www.yna.co.kr/view/AKR20261210173300062",
+    "source": "연합뉴스 산업",
+    "published": "2026-12-10T17:14:13+09:00",
+    "category": "esg",
+    "coverage": 9
+   },
+   {
+    "title": "한화생명, MSCI AA·KCGS 7년 연속 A…ESG 역량 입증",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iYzQ0U085VkppRlRzakpHV0xwcE5nVk1QclpnUEpSTmt0WXNZU1hqR2ZYY29JYXFNUlpyZ1VheWJXV25YUWpVdHdYWnk4M3d6bU9LLUNsbDBNMWFPUWw4bEM4VUhrdWVfZzgyUw?oc=5",
+    "source": "뉴스락",
+    "published": "2026-12-10T18:14:33+09:00",
+    "category": "esg",
+    "coverage": 6
+   },
+   {
+    "title": "AI·반도체 전력수요 급증에 탄소중립·녹색성장 기본계획 지연",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zVTk1SkRpSDVmN1hWQlJkTWx1TW53QVljN2V1ZVQ2ejdfRXZmWmdpVmpYUTJtOGJfTFl4UlliXzFYd0ppUUtxWXR6VFZveUh2ckpXdW5WcDJveDZzaUE?oc=5",
+    "source": "기후에너지데이터뱅크",
+    "published": "2026-12-10T17:10:02+09:00",
+    "category": "esg",
+    "coverage": 2
+   }
+  ],
+  "자본정책·주주환원": [
+   {
+    "title": "“삼성생명, 삼성전자 배당금 2.3조원 확보…자사주 매입·소각 기대”",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54UnM1bnExRXJndkt3S1VqVEhlXzQ0QmdkaG96LXNoY0tjcnRQcU9yVW1pTy1nSzNva2JVWUtweGxmOHhFY2lCWlFmS25IVno5c3RwN09HTEt5VVdkeHBSMUZic1ZYYU9yRGxr0gFrQVVfeXFMTnhSczVucTFFcmd2S3dLVWpUSGVfNDRCZ2Rob3otc2hjS2NydFBxT3JVbWlPLWdLM29rYlVZS3B4bGY4eEVjaUJaUWZLbkhWejlzdHA3T0dMS3lVV2R4cFIxRmJzVlhhT3JEbGs?oc=5",
+    "source": "SR타임스",
+    "published": "2026-12-10T10:32:52+09:00",
+    "category": "capital",
+    "coverage": 7
+   },
+   {
+    "title": "KT&G, 자사주 3600억 소각 끝냈다…2030년까지 주주환원 ‘5조’",
+    "link": "https://www.mk.co.kr/news/stock/12230106",
+    "source": "매일경제 증권",
+    "published": "2026-12-09T17:12:20+09:00",
+    "category": "capital",
+    "coverage": 33
+   },
+   {
+    "title": "NH투자증권 \"삼성생명 주주환원 강화, 삼성전자 배당 수익으로 자사주 매입·소각 전망\"",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5lalN4OXU1UFI5dkRZaXJUcjBEU09YU1lmRzlrYXRteUx2UzE2NjdGSV9mQ1piUk5PcmplbU14c0psS3lmRFRJT3RxS0t6UWxfalJuTk1rSm9KSkdSTVRxNVJwdUNBOF8yX1o4NGtjRVkxd1E?oc=5",
+    "source": "비즈니스포스트",
+    "published": "2026-12-10T09:11:20+09:00",
+    "category": "capital",
+    "coverage": 1
+   }
+  ],
+  "재정·예산·복지": [
+   {
+    "title": "전남광주교육청 내년도 예산안, 시의회 예결위 통과",
+    "link": "https://www.yna.co.kr/view/AKR20261210127700054",
+    "source": "연합뉴스 산업",
+    "published": "2026-12-10T14:41:01+09:00",
+    "category": "fiscal",
+    "coverage": 2
+   },
+   {
+    "title": "60만원 알바비에 국민연금 9만원?…정은경 \"보험료 5만7천원\"(종합)",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yb195WThldER5YW9JdThicUctSXFPWVhlekZaM1FOZWRzWW1CUm04MU5HTmRtWmVBRUNxQ3dENlhvVFAxaTVaOV81d2Z6cE5IY0Z6b2FXdkZ0R0XSAWBBVV95cUxPZ3NMTGd0WDlDMkVMR1RqMUF2eTZQdk1JLXdBM09qYXpSWlN3bXJ2QnZtdWUxVkNJZ0wwNGdrWmlZTkhPbURydFVxd3o3b1FPekJiM01jbXNQS2lQbmRpSWQ?oc=5",
+    "source": "연합뉴스",
+    "published": "2026-12-10T18:37:17+09:00",
+    "category": "fiscal",
+    "coverage": 7
+   },
+   {
+    "title": "반도체 초과세수 지방 배분 10조8천억원 중 경기도 몫 '0원'",
+    "link": "https://www.yna.co.kr/view/AKR20261210097100061",
+    "source": "연합뉴스 경제",
+    "published": "2026-12-10T11:31:26+09:00",
+    "category": "fiscal",
+    "coverage": 3
+   }
+  ],
+  "인사·조직·노동": [
+   {
+    "title": "NH투자증권 조직개편…'AI&테크부문'에 AX본부 신설",
+    "link": "https://www.hankyung.com/article/2026121010986",
+    "source": "한국경제 증권",
+    "published": "2026-12-10T10:05:38+09:00",
+    "category": "hr",
+    "coverage": 40
+   },
+   {
+    "title": "NH증권, 조직개편·임원인사…\"AI전환 가속·핵심사업 경쟁력↑\"",
+    "link": "https://www.yna.co.kr/view/AKR20261210066600008",
+    "source": "연합뉴스 마켓+",
+    "published": "2026-12-10T10:05:00+09:00",
+    "category": "hr",
+    "coverage": 5
+   },
+   {
+    "title": "철도노조·코레일 임단협 잠정 합의…총파업 유보에 열차 정상 운행",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jMXhWRzhCRERWZ1ZyTlRkbkpCalM0enctdm5teDNzckQ1Z2JSNjYyWEhsRGJpLVBEQS03TnV4cTFxUE9Fcng1bnZaZHJISnRPNVlXcmdR?oc=5",
+    "source": "뉴스21 통신",
+    "published": "2026-12-10T10:54:56+09:00",
+    "category": "hr",
+    "coverage": 4
+   }
+  ],
+  "스타트업·벤처투자": [
+   {
+    "title": "중진공, APEC 회원국과 스타트업 글로벌 성장 해법 모색…해외시장 진출 협력 강화",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1nOUNwU24wS2lZRHh3TWlnQlBpTXM0MlVoZ0FqYjZkNk1NUTRrY0FLS2dRM1VJcHlHaTMzcDhlc19EMS1pYzRKalpiYTVzMUN0LUZIYklvQVIwYXVJa1Q1alNFS0dKWFhKbG9rMF9lUzhWMmc?oc=5",
+    "source": "코리아이글뉴스",
+    "published": "2026-12-10T16:36:07+09:00",
+    "category": "startup",
+    "coverage": 11
+   },
+   {
+    "title": "정부, 2035년까지 딥테크 유니콘 기업 50개 육성…창업 지원 강화",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sTUJPSU1oOWMxYjBXYldGR3N2QlViRXBha3A1d0xWN3AxRXZjSU1QQU92RGM5SDFaeDBYWGozb1VBaUtnSllXdUo5OFNhNkg4VVktVGl3MVpjR3NFRzVv?oc=5",
+    "source": "헬로티",
+    "published": "2026-12-10T11:48:02+09:00",
+    "category": "startup",
+    "coverage": 1
+   },
+   {
+    "title": "[글로벌 창업자가 2026년에 주목해야 할 스타트업 정책 5가지] AI 기술을 보유한 글로벌 스타트업이 한국 시장에 진출하거나 한국 파트너와 협력할 계획이라면, AI 기본법상 규제 준수 요건과 정부 지원 프로그램",
+    "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE8tUzZTdTdkNDNVZWxCUm1sZnZMRHlNTlVrRnVkSGRlbWh5YmIzQlNMaFZDNmlJNlVxYS1OSHkzeHk?oc=5",
+    "source": "AI넷",
+    "published": "2026-12-09T22:36:43+09:00",
+    "category": "startup",
+    "coverage": 1
+   }
+  ],
+  "M&A·지분거래": [
+   {
+    "title": "한화갤러리아, 파이브가이즈 운영사 350억에 매각…지분 9% 유지",
+    "link": "https://www.yna.co.kr/view/AKR20261210168900030",
+    "source": "연합뉴스 경제",
+    "published": "2026-12-10T17:02:41+09:00",
+    "category": "ma",
+    "coverage": 10
+   },
+   {
+    "title": "'대주주·일반주주' 동일가 공개매수 올해 4건 … 모두 상장폐지",
+    "link": "https://www.mk.co.kr/news/stock/12231223",
+    "source": "매일경제 증권",
+    "published": "2026-12-10T17:30:06+09:00",
+    "category": "ma",
+    "coverage": 2
+   },
+   {
+    "title": "다올투자증권, 4년만에 태국법인 분리매각 추진",
+    "link": "https://www.mk.co.kr/news/stock/12231315",
+    "source": "매일경제 증권",
+    "published": "2026-12-10T17:47:18+09:00",
+    "category": "ma",
+    "coverage": 3
+   }
+  ],
+  "마케팅·브랜드": [
+   {
+    "title": "대상웰라이프, 디지털 광고대상 4관왕…브랜드별 영상·체험형 마케팅 성과 인정",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Ja2J5WEp1NmRhNGMwS0FuTnVqcHltSTUwd0h3UFM3RmJVNEx5QVJ5eURWZVhkd2xhRklxSUpfUGlPWHlyX00tdEFwczJQeHd2Tkd0aDBNd19KdURqcFp1UG11UjV6VTdUMWRUbDJBcGN6UDE0X1Vr0gF3QVVfeXFMT0lrYnlYSnU2ZGE0YzBLQW5OdWpweW1JNTB3SHdQUzdGYlU0THlBUnl5RFZlWGR3bGFGSXFJSl9QaU9YeXJfTS10QXBzMlB4d3ZOR3RoME13X0p1RGpwWnVQbXVSNXpVN1QxZFRsMkFwY3pQMTRfVWs?oc=5",
+    "source": "핀포인트뉴스",
+    "published": "2026-12-10T15:07:48+09:00",
+    "category": "marketing",
+    "coverage": 5
+   },
+   {
+    "title": "소비자 트렌드를 콘텐츠와 제품으로… CJ제일제당, 경계 넘나드는 마케팅으로 브랜드 경쟁력 강화",
+    "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNYm1YTTJRT0RYZjdyZDdCQjhIbzZlQUVnak9XZmstTTVRcHZtNV9TT05oQXVqeEJaR09nQm1lMTlwQU5zQ2I4RHF6czF3aDRtMU9Ub3FQVUxlb1ByMnUtR3kyelZGQzUxa0s0ZG9yckp6cjA5dkxXOTNpNGRzNHJYMklWREltcFlVeXBUNl9HOXg3U1NWelBWb2wzc1VXSkZ4Ml94QUpPZ2tNMkFpZE9vTTNFc01MUTFTbU44R3BDN0luYU1OSmVGYjZqYWtpNHpycy1vVUprckxoLVBITEd2SXlrQkYxWXZORXdWYzFKUTV2TmhIajAzcHJQdkxyYm1oRTBSUzNBNXFIbG5oVXU3Mll6SVhZbXpuLWFmd0JGX3pUUzMxRmwzQTFhZzVaaGFFeXRxSA?oc=5",
+    "source": "CJ 뉴스룸",
+    "published": "2026-12-10T11:23:54+09:00",
+    "category": "marketing",
+    "coverage": 3
+   },
+   {
+    "title": "\"위스키 훈연 향에 블랙베리 풍미\"…잭 다니엘스, 신제품 출시",
+    "link": "https://www.yna.co.kr/view/AKR20261210109100030",
+    "source": "연합뉴스 경제",
+    "published": "2026-12-10T14:25:40+09:00",
+    "category": "marketing",
+    "coverage": 2
+   }
+  ],
+  "산업·규제 정책": [
+   {
+    "title": "위성곤 지사 “전기차 구매 보조금 정부 지원 확대” 요청",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9lakFfMEtLZDRTelJidmdyZzZWTkotVnNLVVdKN3BSUjNnWkpfU1N3Q0w1SXR4aFkyd2dKd2JjSGhfVjFqM2Fra2lVd1NPc0psdTBzcm4xRWVuQ0JROGxSeWF3czFxMV9XWjBJ?oc=5",
+    "source": "제주의소리",
+    "published": "2026-12-10T17:05:34+09:00",
+    "category": "policy",
+    "coverage": 1
+   },
+   {
+    "title": "전북, AI 데이터센터·로봇 산업 육성 탄력…특별법 개정안 국회 통과",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5qR2FoVEM4clZ1enVzQTFESVA3Mkw2SHJKa29qRlRVczBmLWZyYTlCbGxlcHBDQTd4VXJiYzMwS1ZoTWpuR09RVl9wWVpFZw?oc=5",
+    "source": "전자신문",
+    "published": "2026-12-09T19:00:00+09:00",
+    "category": "policy",
+    "coverage": 1
+   },
+   {
+    "title": "공공기관, 국산 AI반도체 '퍼스트 펭귄' 나선다…반도체특별법 우선구매 추진",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1SX2JoVDdlM0JRMVh1UWwzUHFYNGZITEpRTTluSzg3dnJOYUI3VEM3dW9CZldiWTFBV0RCaEtHbTRkZUxtTDRfTDA3b2ZRUQ?oc=5",
+    "source": "전자신문",
+    "published": "2026-12-10T17:25:58+09:00",
+    "category": "policy",
+    "coverage": 1
+   }
+  ],
+  "경쟁·공정거래": [
+   {
+    "title": "공정위, 증권사 6곳 현장조사 … 이번엔 퇴직연금 담합 혐의로",
+    "link": "https://www.mk.co.kr/news/stock/12230210",
+    "source": "매일경제 증권",
+    "published": "2026-12-09T17:37:38+09:00",
+    "category": "competition",
+    "coverage": 4
+   },
+   {
+    "title": "아디다스, 대리점 등급 매겨 상품 주문 제한…공정위 제재",
+    "link": "https://www.yna.co.kr/view/AKR20261210074000002",
+    "source": "연합뉴스 경제",
+    "published": "2026-12-10T12:00:08+09:00",
+    "category": "competition",
+    "coverage": 4
+   },
+   {
+    "title": "여야 극한 대치에 공정위 ‘민생 입법’ 유탄…과징금 상향 '연내 처리' 사실상 무산",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8yWUducG95RG9qNnhmUG5KQjhCVXVsSHV0Y0Ffck5RTERvSkZROVRtUDdoMFNpdzV2LTlsOXhGSG9QWFBuRHE5ak5UNTctN2d6MUtmX2s2NTRZVlV2UTU5VWYwaWNSUWpVMEliUmVpNHFyeDd4SXhR?oc=5",
+    "source": "아시아경제",
+    "published": "2026-12-10T11:00:00+09:00",
+    "category": "competition",
+    "coverage": 1
+   }
+  ],
+  "공급망·생산": [
+   {
+    "title": "삼성전자 SK하이닉스 메모리 '감산 카드' 약해지나 : 중국발 메모리 공급과잉 대비 수익성 전략 고심",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9rQjk4aVNNY3dObF9wOWpHOV9DYzZTNGlnMElrWXdDZExaX3BsZ3hnVUZPQ2FwWXFlOXp3alBDOTFCd3NXVUhaeGFoQ2pHVGtuNHZrdkZoUQ?oc=5",
+    "source": "허프포스트코리아",
+    "published": "2026-12-10T16:41:00+09:00",
+    "category": "supply",
+    "coverage": 1
+   },
+   {
+    "title": "러시아 야말 LNG, EU 수입금지 앞두고 수출 확대…글로벌 LNG 공급망 재편 전망",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5UejRlR3lhZDd2d1JPaHd5RXctYlRlTDhlLXBpLVppVGlVc1ptTmljUkNkSzMzM1Q0OC1QV0R3WEtDNmVsYXdtenVSQWRkNXB6bXkxSWhsN1lQWGRpdHBNdVJWQllQYjNURDI0VUk3RVM5QQ?oc=5",
+    "source": "에너지데일리",
+    "published": "2026-12-10T16:32:56+09:00",
+    "category": "supply",
+    "coverage": 1
+   },
+   {
+    "title": "현대모비스·하나은행·무보, 3천억원 수출공급망보증 협약",
+    "link": "https://www.yna.co.kr/view/AKR20261210083900003",
+    "source": "연합뉴스 경제",
+    "published": "2026-12-10T11:00:01+09:00",
+    "category": "supply",
+    "coverage": 1
+   }
+  ],
+  "실적": [
+   {
+    "title": "엔비디아, 분기 매출·영업이익 두 배 성장…젠슨 황 기본 연봉 1달러로 삭감",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9EOTl2V2pUVV9CNm8xbTRub2pkdkZBREtGUE9JMVc1TnVQR0VLamlDSFhKZHJoTWVxNVEta3oteFhzeFdWd3RJNGRTSUY?oc=5",
+    "source": "한국IT산업뉴스",
+    "published": "2026-12-10T10:48:59+09:00",
+    "category": "earnings",
+    "coverage": 1
+   },
+   {
+    "title": "[오늘 이 종목] 영업이익 100조 시대 'SK하이닉스' · 렉라자 글로벌 훈풍 '유한양행' 주목",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13UVp2bEtPLU4yUjZCR0hTb2EwLW5rTWZIWGNfTnhJWmluZEZnRlZIdlFOOWFOZDdleEYtQU9zVk5Dc2N1Ukpoam9qNVFXSXdfYjlPdDdDbzVUeDNzMi1xLU56eldyWmxT0gFuQVVfeXFMTWk5NWdzTmZPNDNVcjItczlxLXRmSkdTZlFTXzdVZDZfal9FLVJJU1daUHFZdTNZWUJsSG9GdVBwLVRmWXZTRmJjU0lIVTZMOVNOUzlRVUZjRDhFMmZlSDAxa3NDZWNlR2ZJejlfeVE?oc=5",
+    "source": "머니투데이",
+    "published": "2026-12-10T11:40:49+09:00",
+    "category": "earnings",
+    "coverage": 1
+   },
+   {
+    "title": "현대차증권 \"CJ제일제당, 내년 영업이익 16% 증가\"…목표주가 24만원 유지",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ham1SYWI4VE9UVUN4anVJLWtnYTBJNTZiT19YcEszdlJka0ZHdzdQTDdRaHNWX09yZ2ZQUGNzVEI1bm8yUWRPY1hfNjNKNzNmWmYteG5vYW9rUQ?oc=5",
+    "source": "파이낸셜뉴스",
+    "published": "2026-12-10T09:03:57+09:00",
+    "category": "earnings",
+    "coverage": 1
+   }
+  ],
+  "무역·통상": [
+   {
+    "title": "K푸드 국제규격·할랄인증기관 만든다…비관세장벽 해소에 총력",
+    "link": "https://www.yna.co.kr/view/AKR20261210124400017",
+    "source": "연합뉴스 경제",
+    "published": "2026-12-10T14:19:17+09:00",
+    "category": "trade",
+    "coverage": 2
+   },
+   {
+    "title": "美 보호무역 뚫고 또 '0%'…현대제철·포스코 냉연강판 무관세 굳히기",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52VFI4Y3RfTGlBanJWN0g5QjRzMy1VSnY5LXJ1eTFrNUR4R3R3R0U1ODU4OXJCV3U2dzkwUk5Xc3UzX25jVTVmUENqVFVqS3ppQTVGaFM2M3BIdnB4YWJsYlpySldmd3ZZSXNJ?oc=5",
+    "source": "한국신용신문",
+    "published": "2026-12-10T15:16:00+09:00",
+    "category": "trade",
+    "coverage": 1
+   },
+   {
+    "title": "포스코, 美 후판 저가 판매 최종판정…이의 제기에도 반덤핑 관세 확정",
+    "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOTnpkU1piaUNpOExleEFPdm81UXhKZ1RtLWtPQnBpd0FSdmgxTmhtNk5xUFNUSVhNUG82c0xBWlZSXzVHdElqT0FVbnVtcE5mbGFURmpTZElRUUI3V09ESVdYRzk5S3Z6anBXY01jTmtjMVoySDd2R0JhMGRTZHU5ODJST0NJaEUzc2VtRDdpU1NYR0F3ellWVk8zLWgxTFhzbjBFN2xkMmVvejIwcjhXOHp5RlVycnFfWkduMERONXdTdFJKbUYyaldOTkpTX0lqSmF4bTZfRUxPZnFsOFdjRVF4SWdJd0N2cGdXNURkV3F4UEhqX0c5VUpTVkRvZUZyVTV4bTdkUzVuSzdyZjkxRUpTS0FMeTRiVDRyTl9xaDJWSkZIN1FNR3ZyeEQzLVVPaFBF?oc=5",
+    "source": "뉴스필드",
+    "published": "2026-12-10T12:38:58+09:00",
+    "category": "trade",
+    "coverage": 1
+   }
+  ],
+  "세금·세법": [
+   {
+    "title": "노원구, 지방교부세법 개정 건의로 자치구 재정 여건 반영 촉구해",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2RGk5LURzcjNxMFYxTllEVXZEYVBDTV8zSUVhR3RzMEQxVndreEppZkltbjFXaXd1RnE2MVU4aWZvbF92STB0UjBkQmJKNUhtc19jTWFVWWMwM1lhLTNHV1lOaUNjYmJMVXfSAW5BVV95cUxNLUN6OG1JVmZ2Y095eGlUZnR2akNHY2xGdTduZ3JJVDZ4R29YdUtjUTZYQ3hjeG5tMjhvRmVhd2tGd3UtMWR6VllqaG9KQVQ2dkRKbC13RHhMM05TQVFfUUU0cFBVQnFmLWVNaXNFZw?oc=5",
+    "source": "(노원뉴스) 나우온",
+    "published": "2026-12-10T15:01:56+09:00",
+    "category": "tax",
+    "coverage": 1
+   },
+   {
+    "title": "세무사회, 내년부터 달라지는 세금제도 담은 '핵심 개정세법' 무료 공개",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5SNlpVYTZWUU5BYV93SF83RW9PRlBCUThVa3RHck12bTV0cy1rcFRPRkJNZU1RaGNWMzdjaHdpaW9scEtUNEdmanFzUzVsRDBfZmM3MmlQbDR2Ql9HR2FJUDJrUFRqT2pSckJVeFNYaw?oc=5",
+    "source": "조세일보",
+    "published": "2026-12-10T09:15:00+09:00",
+    "category": "tax",
+    "coverage": 3
+   },
+   {
+    "title": "국세청 '홈택스' AI 장착 \"세금신고 방법 물어봐요\"",
+    "link": "https://www.mk.co.kr/news/economy/12231285",
+    "source": "매일경제 경제",
+    "published": "2026-12-10T17:38:40+09:00",
+    "category": "tax",
+    "coverage": 1
+   }
+  ],
+  "IPO·상장": [
+   {
+    "title": "데스틴파워, 공모가 6000원 확정…22일 코스닥 상장",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUnBPLWpYVVpsaHpsREdtSFFyX1B2Q2FVeWtkRkh4UUtaRGc0Z1UzNGdzbFNzTm9BeDRVRDkyNXBDRkVBT0RSbFluR0ZfNUsyU3J5TnpDSjRZcV9UMGNVREVoV0lZTzVNNW84SjhvWFhFNlF2aFNKVF9wUU5rUkJnVw?oc=5",
+    "source": "이데일리",
+    "published": "2026-12-10T17:40:25+09:00",
+    "category": "ipo",
+    "coverage": 2
+   },
+   {
+    "title": "[IPO챗] 엠디에스코리아 \"상장 계기로 글로벌 종합식품기업 도약하겠다\"",
+    "link": "https://www.yna.co.kr/view/AKR20261210122900008",
+    "source": "연합뉴스 경제",
+    "published": "2026-12-10T14:03:50+09:00",
+    "category": "ipo",
+    "coverage": 2
+   },
+   {
+    "title": "우리투자스팩1호 14일 코스닥 신규 상장",
+    "link": "https://www.yna.co.kr/view/AKR20261210181500008",
+    "source": "연합뉴스 산업",
+    "published": "2026-12-10T17:52:28+09:00",
+    "category": "ipo",
+    "coverage": 2
+   }
+  ],
+  "회계·감사": [
+   {
+    "title": "외부감사인 선임 기한 놓치면 지정 대상…금감원 안내",
+    "link": "https://www.yna.co.kr/view/AKR20261209163500002",
+    "source": "연합뉴스 마켓+",
+    "published": "2026-12-10T06:00:02+09:00",
+    "category": "accounting",
+    "coverage": 1
+   },
+   {
+    "title": "금융당국, '회계기준 위반' 휴민로보틱스 등 5곳 감사인 지정 조치",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRE5kRlV0T293bFRaRjQ1TENqblFVTERPVWpTUWhWc1FUUjFNUUlBN3ZBVEU2dG5YcmVJZTMzWGlUOENwdnJPMkxfNGFadzhOeGRpX2Nra19CME1PWURTaVMzSlZZdHRiOUlRLXhTMmFvYWlZVGdTV1gzQzVueXJBRg?oc=5",
+    "source": "이데일리",
+    "published": "2026-12-09T19:26:48+09:00",
+    "category": "accounting",
+    "coverage": 1
+   },
+   {
+    "title": "증선위, 회계기준 위반 5개사 제재 … 3곳 통보·고발",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16N25ZYW9MNVNGbDJFTjFmdTh6RjltWS1CM3N1LW44ZlJ0S09TN29BQXZKbVZCdU5CSlNDSndLdnRyeEJOdDJIYkxPQW5MTEFSdjE1b0dXTVBwVXBZZ09BYlBnMTFOWm50YTdKWmxn?oc=5",
+    "source": "세이프머니",
+    "published": "2026-12-10T11:04:03+09:00",
+    "category": "accounting",
+    "coverage": 2
+   }
+  ],
+  "지배구조·상법": [
+   {
+    "title": "LG전자 등 5개사, 기업지배구조보고서 공시우수법인 선정",
+    "link": "https://www.yna.co.kr/view/AKR20261210136700008",
+    "source": "연합뉴스 경제",
+    "published": "2026-12-10T15:03:17+09:00",
+    "category": "governance",
+    "coverage": 3
+   },
+   {
+    "title": "바이오노트, 상법상 재직 한도 6년 채운 독립이사 3명 전원 교체",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5uQnZOVXJ4Nk80OGFvc1VLVS1lbEdEdkxDWkNETk50TGhWZ2RYQ0hLRXNfX296SjB0T3JVcXg0Skdnc0VYcHZ4dzFuRFlQYmxhMmotak5HdHNxOVhzUEpYLUdmeUZQWlVQ0gFsQVVfeXFMUGlQSGZBSXNyNWpKa3E5WUVCTUpPbC1NRXpDUWJGZkYybkc2TEhCNklfbTZVLTlWVHdsc0xsZ202ZjR5LXc2WHRPQjI1X3o5cXJPaTliRXkzbmlFbERhbVNUSmFFaGpDTUx5cVgt?oc=5",
+    "source": "블로터",
+    "published": "2026-12-10T17:47:27+09:00",
+    "category": "governance",
+    "coverage": 1
+   },
+   {
+    "title": "거래소, 강원랜드·LG전자 등 5개사 지배구조보고서 공시우수법인 시상",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85ejI5UnpiajVwT0o3MFUzOEpJVll6aHZBeHY1bk5CMmxMMTB3YlA1bGFlTGU1UXo4QTBWTXlWVFpRVkRsTkl3LS1YaExFQnBmQnVXUg?oc=5",
+    "source": "이투데이",
+    "published": "2026-12-10T15:39:00+09:00",
+    "category": "governance",
+    "coverage": 2
+   }
+  ],
+  "가격·소비": [
+   {
+    "title": "해태제과 '빨라쪼', 3년 만에 가격 인상…컵·콘 1천원씩 올려",
+    "link": "https://www.yna.co.kr/view/AKR20261210189200030",
+    "source": "연합뉴스 경제",
+    "published": "2026-12-10T18:45:56+09:00",
+    "category": "pricing",
+    "coverage": 2
+   },
+   {
+    "title": "'전남광주통합 10% 할인 상생카드' 전남권선 발급 불편",
+    "link": "https://www.yna.co.kr/view/AKR20261210062800054",
+    "source": "연합뉴스 마켓+",
+    "published": "2026-12-10T09:57:18+09:00",
+    "category": "pricing",
+    "coverage": 1
+   },
+   {
+    "title": "2026년 12월 포드 가격표 및 프로모션: 다양한 차량이 대폭 할인되며, 구매자는 아이폰 18 프로 맥스를 받을 수 있는 기회를 얻습니다.",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQlFNZG05RXM5dE9nalA5RzZQb0ZXbnJTeWdFQmFVaEVURzBuZ2o4Tl9uNHFuUzgxR3ZBOHFacVdwNUtNOWFVUDZFU2pxeHA5bWlIZ2hkM29XSEU3UUhlSEZSMlIyN3RIa25zUnQwNzRhYnlOaHEtNEktZi1SUTdPMmRkeWZvTF9xcng3Qmk4TzlOUk5UM3R2czJZRXZsT1J1Mkt6eVdJTEFoZTAxd240X01mUndsakRnZlJTNlJnRWg2TFNhZEE?oc=5",
+    "source": "Vietnam.vn",
+    "published": "2026-12-10T12:56:22+09:00",
+    "category": "pricing",
+    "coverage": 1
+   }
+  ],
+  "전략·신사업": [
+   {
+    "title": "앞날 캄캄해도…기업 37% \"미래 먹거리는 공격 투자\"",
+    "link": "https://www.hankyung.com/article/2026121027361",
+    "source": "한국경제 경제",
+    "published": "2026-12-10T18:24:00+09:00",
+    "category": "strategy",
+    "coverage": 1
+   },
+   {
+    "title": "NH투자증권, AI 조직 통합…IB 해외 진출·리테일 개편 단행",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8tSG1NX2RRSUpYT3RlWC1ob2hSS0toc2VKenB5RnZSallPbC1ZZlVuVTJKNngtd2lUNmM3TEc3MWJhbGRmV2NuZllwWXR0OENUN3JrVHk4QUFpOTc3Q043TlRZZ3JhZTJjSk1ySGNUUUpLUTFXR25OLTMwYWw?oc=5",
+    "source": "글로벌에픽",
+    "published": "2026-12-10T10:14:39+09:00",
+    "category": "strategy",
+    "coverage": 1
+   },
+   {
+    "title": "구미시, 지방시대위원회 개최… 미래 성장 전략 모색",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CWDVzWVRDV1dJZ3FWQkdIVXd6ZUlGc251bC1ZNmc4c3RhZGdZVmxSZU9oSG1YMEtncVJCUWQyQndwS243ZElKQ2ZrQ0hPZDN0QV9XeTlTbzJhcXB5blF4U3FqSGU?oc=5",
+    "source": "열린뉴스통신",
+    "published": "2026-12-10T08:48:28+09:00",
+    "category": "strategy",
+    "coverage": 1
+   }
+  ],
+  "분할·지배구조 개편": [
+   {
+    "title": "하림산업의 공교로운 회계 변경과 인적분할…양재동 개발 배당 45.59%가 ‘김홍국 부자’ 몫",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3VFkwTmpjR1huUkZlZkdKak5yQUp2YlY5Y0M4b2E0NlNna2tleHhPcmRfaHFLa2ZCWk1RWkZrT19XSE5QWDZHeW1DT2J6Wk9LMGlfVldZcy1nVnFsbjg2S2pkMDRRR3lROEs40gFvQVVfeXFMTWhIVzhVV3FreW0yZ0ZtT0J3NmgzYkdHSUVKSlFPSzRzeDFMdHpmZlVZZWVtZlV3ZE9sNllYcjVPZGNHalItMFZWWFdHWXFWRFhXMkhGTEhRQ3NkVm5CZlBVV3NmeGgzS2pycko4cDVJ?oc=5",
+    "source": "더퍼블릭",
+    "published": "2026-12-10T13:11:24+09:00",
+    "category": "split",
+    "coverage": 1
+   }
+  ]
+ },
+ "news_counts": {
+  "split": {
+   "stories": 1,
+   "articles": 1
+  },
+  "ma": {
+   "stories": 48,
+   "articles": 64
+  },
+  "ipo": {
+   "stories": 9,
+   "articles": 12
+  },
+  "capital": {
+   "stories": 45,
+   "articles": 114
+  },
+  "earnings": {
+   "stories": 21,
+   "articles": 22
+  },
+  "accounting": {
+   "stories": 7,
+   "articles": 8
+  },
+  "governance": {
+   "stories": 4,
+   "articles": 8
+  },
+  "tax": {
+   "stories": 12,
+   "articles": 17
+  },
+  "competition": {
+   "stories": 23,
+   "articles": 33
+  },
+  "hr": {
+   "stories": 43,
+   "articles": 102
+  },
+  "supply": {
+   "stories": 27,
+   "articles": 30
+  },
+  "trade": {
+   "stories": 20,
+   "articles": 22
+  },
+  "pricing": {
+   "stories": 4,
+   "articles": 5
+  },
+  "marketing": {
+   "stories": 35,
+   "articles": 55
+  },
+  "startup": {
+   "stories": 63,
+   "articles": 79
+  },
+  "global": {
+   "stories": 89,
+   "articles": 119
+  },
+  "esg": {
+   "stories": 80,
+   "articles": 115
+  },
+  "fiscal": {
+   "stories": 78,
+   "articles": 112
+  },
+  "policy": {
+   "stories": 32,
+   "articles": 38
+  },
+  "strategy": {
+   "stories": 3,
+   "articles": 3
+  },
+  "macro": {
+   "stories": 104,
+   "articles": 159
+  }
+ },
+ "cards": [
+  "stock_acquisition",
+  "share_exchange"
+ ],
+ "lessons": [
+  "payout_policy"
+ ],
+ "subject": "상법",
+ "subject_lessons": [
+  "cl_mna_procedure"
+ ],
+ "news_cases": [
+  {
+   "title": "“삼성생명, 삼성전자 배당금 2.3조원 확보…자사주 매입·소각 기대”",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54UnM1bnExRXJndkt3S1VqVEhlXzQ0QmdkaG96LXNoY0tjcnRQcU9yVW1pTy1nSzNva2JVWUtweGxmOHhFY2lCWlFmS25IVno5c3RwN09HTEt5VVdkeHBSMUZic1ZYYU9yRGxr0gFrQVVfeXFMTnhSczVucTFFcmd2S3dLVWpUSGVfNDRCZ2Rob3otc2hjS2NydFBxT3JVbWlPLWdLM29rYlVZS3B4bGY4eEVjaUJaUWZLbkhWejlzdHA3T0dMS3lVV2R4cFIxRmJzVlhhT3JEbGs?oc=5",
+   "category": "자본정책·주주환원",
+   "theory": "payout_policy"
+  },
+  {
+   "title": "원/달러 환율, 미국 금리 인상에도 소폭 상승…1,321.2원",
+   "link": "https://www.yna.co.kr/view/AKR20261210153500002",
+   "category": "거시경제",
+   "theory": "business_cycle"
+  },
+  {
+   "title": "엔비디아, 분기보고서 지각 제출…\"대만 배송 거액벌금 가능성\"(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261210025700009",
+   "category": "글로벌 기업",
+   "theory": "disruptive_innovation"
+  },
+  {
+   "title": "전남광주교육청 내년도 예산안, 시의회 예결위 통과",
+   "link": "https://www.yna.co.kr/view/AKR20261210127700054",
+   "category": "재정·예산·복지",
+   "theory": "pf_debt_rules"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "상장사 물적분할에 반대하는 주주에게 주식매수청구권이 생긴 것은 언제 이후 이사회 결의분부터일까?",
+   "choices": [
+    "2025년 7월",
+    "2011년",
+    "2020년",
+    "2022년 12월 27일"
+   ],
+   "answer": 3,
+   "explain": "자본시장법 시행령 개정으로 2022년 12월 27일 이후 이사회 결의한 상장사 물적분할부터 적용됐다.",
+   "topic": "합병·분할 절차와 주식매수청구권(물적분할 반대주주 보호 포함)",
+   "answer_label": "D"
+  },
+  {
+   "q": "파괴적 혁신이 처음 자리 잡는 곳은 주로 어디일까?",
+   "choices": [
+    "명품 시장",
+    "기존 기업의 가장 수익성 높은 고객층",
+    "정부 조달 시장",
+    "기존 기업이 관심 없는 저가·비주류 시장"
+   ],
+   "answer": 3,
+   "explain": "1등 기업이 무시하는 시장에서 시작해 위로 올라온다.",
+   "topic": "파괴적 혁신과 기술 S곡선",
+   "answer_label": "D"
+  },
+  {
+   "q": "경기 침체와 물가 상승이 동시에 나타나는 현상은?",
+   "choices": [
+    "스태그플레이션",
+    "리플레이션",
+    "디플레이션",
+    "골디락스"
+   ],
+   "answer": 0,
+   "explain": "원자재 가격 급등 같은 비용 충격이 대표적인 원인이다.",
+   "topic": "경기순환·물가와 재정정책",
+   "answer_label": "A"
+  },
+  {
+   "q": "이미 지배하는 상장 자회사의 나머지 지분을 주식교환으로 가져올 때 연결재무제표 처리로 맞는 것은?",
+   "choices": [
+    "처분손익 인식",
+    "영업권 추가 인식",
+    "자본거래로 처리",
+    "지분법 적용"
+   ],
+   "answer": 2,
+   "explain": "지배력이 바뀌지 않는 지분 변동은 K-IFRS 1110상 자본거래다.",
+   "topic": "주식교환·이전(완전자회사 만들기)",
+   "answer_label": "C"
+  },
+  {
+   "q": "2026년 이후 시작하는 사업연도의 법인세 최고세율(지방소득세 제외)은?",
+   "choices": [
+    "22%",
+    "25%",
+    "27.5%",
+    "24%"
+   ],
+   "answer": 1,
+   "explain": "2025년 12월 개정으로 전 구간 1%p 인상. 지방소득세까지 더하면 27.5%.",
+   "topic": "규모·세율 감각",
+   "answer_label": "B"
+  },
+  {
+   "q": "삼성전기의 2025년 영업이익률(영업이익 ÷ 매출)은 대략 얼마일까?",
+   "choices": [
+    "4.0%",
+    "8.1%",
+    "12.9%",
+    "19.4%"
+   ],
+   "answer": 1,
+   "explain": "매출 11.3조원, 영업이익 9,133억원 → 8.1%.",
+   "topic": "오늘의 기업",
+   "answer_label": "B"
+  }
+ ],
+ "company": "삼성전기",
+ "brief": [
+  {
+   "tag": "거시경제",
+   "text": "원/달러 환율, 미국 금리 인상에도 소폭 상승…1,321.2원",
+   "link": "https://www.yna.co.kr/view/AKR20261210153500002"
+  },
+  {
+   "tag": "글로벌 기업",
+   "text": "엔비디아, 분기보고서 지각 제출…\"대만 배송 거액벌금 가능성\"",
+   "link": "https://www.yna.co.kr/view/AKR20261210025700009"
+  },
+  {
+   "tag": "M&A·지분거래",
+   "text": "한화갤러리아, 파이브가이즈 운영사 350억에 매각…지분 9% 유지",
+   "link": "https://www.yna.co.kr/view/AKR20261210168900030"
+  },
+  {
+   "tag": "공시",
+   "text": "통신·방송장비 제조 기업 삼성전자가 대상 회사의 주식을 취득한다.",
+   "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800009"
+  }
+ ]
+}
