@@ -7,13 +7,14 @@
 | 일 | 월 | 화 | 수 | 목 | 금 | 토 |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |   |   | [1](daily/2026/2026-12-01.md) | [2](daily/2026/2026-12-02.md) | <span class="off">3</span> | [4](daily/2026/2026-12-04.md) | <span class="off">5</span><br>[복습](weekly/2026-W49.md) |
-| <span class="off">6</span> | [7](daily/2026/2026-12-07.md) | [8](daily/2026/2026-12-08.md) | [9](daily/2026/2026-12-09.md) | **[10](daily/2026/2026-12-10.md)** | <span class="off">11</span> | <span class="off">12</span> |
+| <span class="off">6</span> | [7](daily/2026/2026-12-07.md) | [8](daily/2026/2026-12-08.md) | [9](daily/2026/2026-12-09.md) | [10](daily/2026/2026-12-10.md) | **[11](daily/2026/2026-12-11.md)** | <span class="off">12</span> |
 | <span class="off">13</span> | <span class="off">14</span> | <span class="off">15</span> | <span class="off">16</span> | <span class="off">17</span> | <span class="off">18</span> | <span class="off">19</span> |
 | <span class="off">20</span> | <span class="off">21</span> | <span class="off">22</span> | <span class="off">23</span> | <span class="off">24</span> | <span class="off">25</span> | <span class="off">26</span> |
 | <span class="off">27</span> | <span class="off">28</span> | <span class="off">29</span> | <span class="off">30</span> | <span class="off">31</span> |   |   |
 
 <details markdown="1"><summary>12월 노트 한 줄 요약</summary>
 
+- [11일(금)](daily/2026/2026-12-11.md): 원/달러 환율, 강달러·위험회피에 6.5원↑…한때 1,335원 돌파
 - [10일(목)](daily/2026/2026-12-10.md): 원/달러 환율, 미국 금리 인상에도 소폭 상승…1,321.2원
 - [9일(수)](daily/2026/2026-12-09.md): 오픈AI, 한국대표에 정기현 전 LG전자 부사장 선임
 - [8일(화)](daily/2026/2026-12-08.md): KT·엔비디아, '피지컬 AI 시대' 통신망 바꾼다…AI 6G 맞손
