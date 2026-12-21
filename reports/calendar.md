@@ -8,12 +8,13 @@
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |   |   | [1](daily/2026/2026-12-01.md) | [2](daily/2026/2026-12-02.md) | <span class="off">3</span> | [4](daily/2026/2026-12-04.md) | <span class="off">5</span><br>[복습](weekly/2026-W49.md) |
 | <span class="off">6</span> | [7](daily/2026/2026-12-07.md) | [8](daily/2026/2026-12-08.md) | [9](daily/2026/2026-12-09.md) | [10](daily/2026/2026-12-10.md) | [11](daily/2026/2026-12-11.md) | <span class="off">12</span><br>[복습](weekly/2026-W50.md) |
-| <span class="off">13</span> | [14](daily/2026/2026-12-14.md) | <span class="off">15</span> | [16](daily/2026/2026-12-16.md) | [17](daily/2026/2026-12-17.md) | **[18](daily/2026/2026-12-18.md)** | <span class="off">19</span><br>[복습](weekly/2026-W51.md) |
-| <span class="off">20</span> | <span class="off">21</span> | <span class="off">22</span> | <span class="off">23</span> | <span class="off">24</span> | <span class="off">25</span> | <span class="off">26</span> |
+| <span class="off">13</span> | [14](daily/2026/2026-12-14.md) | <span class="off">15</span> | [16](daily/2026/2026-12-16.md) | [17](daily/2026/2026-12-17.md) | [18](daily/2026/2026-12-18.md) | <span class="off">19</span><br>[복습](weekly/2026-W51.md) |
+| <span class="off">20</span> | **[21](daily/2026/2026-12-21.md)** | <span class="off">22</span> | <span class="off">23</span> | <span class="off">24</span> | <span class="off">25</span> | <span class="off">26</span> |
 | <span class="off">27</span> | <span class="off">28</span> | <span class="off">29</span> | <span class="off">30</span> | <span class="off">31</span> |   |   |
 
 <details markdown="1"><summary>12월 노트 한 줄 요약</summary>
 
+- [21일(월)](daily/2026/2026-12-21.md): 산업부·코트라, 내년 수출바우처 역대 최대 949억원 지원
 - [18일(금)](daily/2026/2026-12-18.md): 삼성전자, 엔비디아 게임 '지포스 나우'에 HDR10+ 기술 적용
 - [17일(목)](daily/2026/2026-12-17.md): 반도체 호황에 기업 매출증가율·영업이익률 또 역대 최고
 - [16일(수)](daily/2026/2026-12-16.md): ‘테슬라 자율주행' 유럽 전역 허용 눈앞…한국은 인증 필요
