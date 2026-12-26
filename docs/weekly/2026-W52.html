@@ -1,0 +1,615 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026년 52주차 복습 노트</title>
+<style>
+:root {
+  --bg: #fbfaf7; --surface: #ffffff; --text: #1d1f23; --muted: #5d636e; --line: #e4e1da;
+  --accent: #1f5f8b; --accent-soft: #e8f0f6; --warn-bg: #fff6e0; --warn-line: #e8c46a; --code: #f2f0eb;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #15171b; --surface: #1c1f24; --text: #e6e6e3; --muted: #a2a7b0; --line: #2e3238;
+    --accent: #7db7e0; --accent-soft: #1f2c37; --warn-bg: #2d2717; --warn-line: #8a7230; --code: #24282e;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #15171b; --surface: #1c1f24; --text: #e6e6e3; --muted: #a2a7b0; --line: #2e3238;
+  --accent: #7db7e0; --accent-soft: #1f2c37; --warn-bg: #2d2717; --warn-line: #8a7230; --code: #24282e;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+  font-size: 16px; line-height: 1.7; word-break: keep-all; overflow-wrap: anywhere;
+}
+header.top { border-bottom: 1px solid var(--line); background: var(--surface); }
+header.top .wrap { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; padding-top: 12px; padding-bottom: 12px; }
+header.top a { color: var(--text); text-decoration: none; font-weight: 600; }
+header.top nav a { font-weight: 500; color: var(--muted); margin-right: 14px; }
+.wrap { max-width: 880px; margin: 0 auto; padding-left: 16px; padding-right: 16px; }
+main { padding-top: 8px; padding-bottom: 64px; }
+h1 { font-size: 1.6rem; line-height: 1.35; margin: 28px 0 8px; }
+h2 { font-size: 1.25rem; margin: 40px 0 12px; padding-top: 12px; border-top: 2px solid var(--line); }
+h3 { font-size: 1.08rem; margin: 28px 0 8px; }
+p, ul, ol { margin: 8px 0 12px; }
+a { color: var(--accent); }
+blockquote { margin: 12px 0; padding: 10px 14px; background: var(--warn-bg); border-left: 3px solid var(--warn-line); border-radius: 4px; }
+blockquote p { margin: 4px 0; }
+.table-wrap { overflow-x: auto; margin: 10px 0 16px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; font-size: 0.92rem; font-variant-numeric: tabular-nums; }
+th, td { padding: 7px 10px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: var(--accent-soft); font-weight: 600; white-space: nowrap; }
+tr:last-child td { border-bottom: none; }
+details { margin: 8px 0 16px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+summary { cursor: pointer; color: var(--accent); font-weight: 600; }
+code { background: var(--code); padding: 1px 5px; border-radius: 4px; font-size: 0.9em; }
+hr { border: none; border-top: 1px solid var(--line); margin: 32px 0 16px; }
+footer { color: var(--muted); font-size: 0.85rem; }
+.brief { background: var(--accent-soft); border-radius: 10px; padding: 4px 16px 4px 12px; margin: 8px 0 12px; }
+.brief ol { padding-left: 22px; margin: 10px 0; }
+.brief li { margin: 8px 0; }
+.jump { color: var(--muted); font-size: 0.88rem; }
+.jump p { margin: 4px 0 8px; }
+.off { color: var(--muted); opacity: 0.6; }
+@media (max-width: 600px) { body { font-size: 15px; } h1 { font-size: 1.35rem; } th, td { padding: 6px 8px; } }
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="../today.html">매일 경영·경제 케이스 노트</a>
+  <nav><a href="../today.html">오늘의 노트</a><a href="../calendar.html">캘린더</a><a href="../scale.html">규모 지도</a></nav>
+</div></header>
+<main class="wrap">
+<h1>2026년 52주차 복습 노트</h1>
+<p>2026-12-19 ~ 2026-12-26 · 2026-12-26 11:47 생성 · <a href="../theories.html">이론·제도 사전</a></p>
+<p>한 주 동안 무엇이 화제였는지 훑고, 배운 이론과 전공 내용을 다시 떠올린 뒤 퀴즈로 확인하는 날입니다.</p>
+<h2>1. 이번 주 이슈 지도</h2>
+<p>날마다 분야별 기사 수(같은 내용을 다룬 보도 포함)입니다. 숫자가 큰 분야가 그 주의 화제였고, 날마다 커지는 분야는 새로 떠오르는 흐름입니다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>분야</th>
+<th>12-21</th>
+<th>12-22</th>
+<th>12-23</th>
+<th>12-24</th>
+<th>12-25</th>
+<th>합계</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>글로벌 기업</td>
+<td>106</td>
+<td>129</td>
+<td>128</td>
+<td>122</td>
+<td>128</td>
+<td>613</td>
+</tr>
+<tr>
+<td>재정·예산·복지</td>
+<td>107</td>
+<td>118</td>
+<td>111</td>
+<td>120</td>
+<td>127</td>
+<td>583</td>
+</tr>
+<tr>
+<td>ESG·에너지</td>
+<td>111</td>
+<td>108</td>
+<td>104</td>
+<td>102</td>
+<td>108</td>
+<td>533</td>
+</tr>
+<tr>
+<td>거시경제</td>
+<td>79</td>
+<td>97</td>
+<td>86</td>
+<td>91</td>
+<td>53</td>
+<td>406</td>
+</tr>
+<tr>
+<td>인사·조직·노동</td>
+<td>28</td>
+<td>52</td>
+<td>100</td>
+<td>105</td>
+<td>111</td>
+<td>396</td>
+</tr>
+<tr>
+<td>자본정책·주주환원</td>
+<td>39</td>
+<td>64</td>
+<td>130</td>
+<td>76</td>
+<td>47</td>
+<td>356</td>
+</tr>
+<tr>
+<td>스타트업·벤처투자</td>
+<td>35</td>
+<td>68</td>
+<td>63</td>
+<td>57</td>
+<td>41</td>
+<td>264</td>
+</tr>
+<tr>
+<td>M&amp;A·지분거래</td>
+<td>6</td>
+<td>57</td>
+<td>73</td>
+<td>51</td>
+<td>41</td>
+<td>228</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>이번 주 가장 많이 보도된 기사</strong></p>
+<ul>
+<li>12-23 인사·조직·노동: <a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE1fUDJMTkJPUzNaTmJNaXN4TVZ5M1RxYmZDTlpMUDZUTnE1TlJrRDFwbGI4MVp3VTFMRUY2Wk0tVlE2akxkQnlDT3FhcWh5Sm9pLXVmLWNxT1Jjc1JmbnlMbTJiY25fRi1LTjJrVE9zMFdBSU3SAXdBVV95cUxQRnROclQweTBISFhjblZKc00zbWVGTTA2ZFI0T0tOVjlsUHBQRHNQZTRoTEVzN0xmWlpqZzhzQldHMDdjMlJ2UlRFcTV2MTJZcEZNUEdHUWFxX2hHOS03VzlOVndNalphRndNbmtmN2VnbnJtWk9CMA?oc=5">삼성전자, 하반기 성과급도 반도체·완제품 희비…메모리 100%·가전 12.5%</a>(37곳 보도)</li>
+<li>12-23 자본정책·주주환원: <a href="https://www.mk.co.kr/news/stock/12240669">상상인, 자사주 401만주 전량 소각…총 발행주식 7.3% 규모</a>(30곳 보도)</li>
+<li>12-22 글로벌 기업: <a href="https://www.yna.co.kr/view/AKR20261222044400002">KB금융, 오픈AI와 그룹 AI 전환·보안 강화 협력 논의</a>(25곳 보도)</li>
+<li>12-22 거시경제: <a href="https://www.yna.co.kr/view/AKR20261221130000002">원/달러 환율, 반도체 수출 훈풍에 3거래일째 하락…1,332.4원</a>(22곳 보도)</li>
+<li>12-23 글로벌 기업: <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTFB2UVRHQ19TTjF6NmE5ZzdqQVpiQ2c3WUdZN0pIeWFicXVIS0dXcGhpSkpyLW0zRDc1OFljbEpFNmtoU19nd2pjVFFoeXliWS1yQ0NWRWpPOHJBSjlJTFYtLVNIdTNmVFktekE?oc=5">S&amp;P, 엔비디아 신용등급 'AA-'로 강등…"규제·안보위험 식별력 의문"</a>(22곳 보도)</li>
+</ul>
+<h2>2. 이번 주 이론 수업</h2>
+<ul>
+<li><a href="../theories.html#operating_leverage">영업레버리지와 손익분기점</a>(재무관리): 고정비 비중이 높은 기업일수록 매출액 변동에 비해 영업이익이 더 크게 변동하는 현상이다.</li>
+<li><a href="../theories.html#business_cycle">경기순환·물가와 재정정책</a>(거시경제): 경제가 확장과 수축을 반복하는 경기순환과, 물가·고용·재정정책이 그 흐름에 미치는 영향을 설명하는 이론이다.</li>
+<li><a href="../theories.html#elasticity">수요·공급과 가격탄력성</a>(미시경제): 가격 변화율에 대한 수요량 변화율(가격탄력성)을 통해 가격 변화가 매출에 미치는 영향을 분석하는 개념이다.</li>
+<li><a href="../theories.html#externality_esg">외부효과와 ESG</a>(미시경제): 거래 당사자가 아닌 제3자에게 비용이나 편익이 전가되는 외부효과와, 이를 기업 경영과 투자 판단에 반영하려는 ESG의 경제학적 근거를 설명한다.</li>
+<li><a href="../theories.html#market_structure">시장구조와 진입장벽</a>(미시경제): 시장 참여 기업의 수와 제품의 동질성에 따라 시장을 완전경쟁, 독점적 경쟁, 과점, 독점으로 구분하고 각 구조에서 가격과 이윤이 결정되는 원리를 설명한다.</li>
+</ul>
+<p>이론마다 '사례에 적용하는 순서'를 보지 않고 떠올릴 수 있는지 확인해 보세요. 막히면 사전에서 다시 읽으면 됩니다.</p>
+<h2>3. 이번 주 전공 수업</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>날짜</th>
+<th>과목</th>
+<th>주제</th>
+<th>한 줄 요약</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2026-12-21</td>
+<td>재무회계</td>
+<td><a href="../theories.html#fa_income_tax">법인세회계와 이연법인세(K-IFRS 1012)</a></td>
+<td>회계 이익과 과세소득의 일시적 차이를 이연법인세자산·부채로 인식하여, 법인세비용을 회계 이익에 대응시키는 기준(K-IFRS 1012)이다.</td>
+</tr>
+<tr>
+<td>2026-12-22</td>
+<td>원가관리회계</td>
+<td><a href="../theories.html#ca_abc">활동기준원가(ABC)와 고객·제품 수익성</a></td>
+<td>간접원가를 생산량이 아니라 원가를 유발한 활동(작업 준비, 검사, 배송 등)의 원가동인에 따라 배부하여 제품과 고객의 실제 수익성을 파악하는 원가계산 방법이다.</td>
+</tr>
+<tr>
+<td>2026-12-23</td>
+<td>세법</td>
+<td><a href="../theories.html#tax_rnd_credit">연구개발·투자 세액공제와 국가전략기술(K-칩스법)</a></td>
+<td>연구개발비와 시설투자액의 일정 비율을 법인세에서 직접 공제하는 제도로, 반도체 등 국가전략기술에는 높은 공제율이 적용된다.</td>
+</tr>
+<tr>
+<td>2026-12-24</td>
+<td>상법</td>
+<td><a href="../theories.html#cl_treasury_stock">자기주식 규제와 소각 의무화(2026년 3차 상법 개정)</a></td>
+<td>2026년 3월부터 회사가 취득한 자기주식은 원칙적으로 1년 이내에 소각해야 하며, 보유하려면 주주총회의 승인을 받아야 한다(3차 상법 개정).</td>
+</tr>
+<tr>
+<td>2026-12-25</td>
+<td>재정학</td>
+<td><a href="../theories.html#pf_tax_incidence">조세의 귀착</a></td>
+<td>조세의 법적 납세의무자와 실질적 부담자는 다르며, 가격탄력성이 낮아 조세를 회피하기 어려운 쪽이 더 큰 부담을 진다는 이론이다.</td>
+</tr>
+</tbody>
+</table></div>
+<p>세법·상법 주제는 입법 취지와 그때의 배경을 한 문장씩 말해 보세요. 왜 생긴 제도인지 설명할 수 있으면 실무에서 바뀐 규정도 금방 이해됩니다.</p>
+<h2>4. 이번 주 공시 사례</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>날짜</th>
+<th>회사</th>
+<th>유형</th>
+<th>규모</th>
+<th>원문</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2026-12-21</td>
+<td>현대지에프홀딩스</td>
+<td>합병</td>
+<td>-</td>
+<td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800368">보기</a></td>
+</tr>
+<tr>
+<td>2026-12-21</td>
+<td>KISCO홀딩스</td>
+<td>주식교환·이전</td>
+<td>대상회사 자산 8,668억원</td>
+<td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800550">보기</a></td>
+</tr>
+<tr>
+<td>2026-12-21</td>
+<td>현대모비스</td>
+<td>분할</td>
+<td>신설회사 자산 5,415억원</td>
+<td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000022">보기</a></td>
+</tr>
+<tr>
+<td>2026-12-22</td>
+<td>샘표</td>
+<td>합병</td>
+<td>상대회사 자산 3,803억원</td>
+<td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800633">보기</a></td>
+</tr>
+<tr>
+<td>2026-12-22</td>
+<td>더블유게임즈</td>
+<td>타법인 주식 취득</td>
+<td>취득금액 3,561억원</td>
+<td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000238">보기</a></td>
+</tr>
+<tr>
+<td>2026-12-22</td>
+<td>코미코</td>
+<td>전환사채(CB)</td>
+<td>발행 총액 1,500억원</td>
+<td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000155">보기</a></td>
+</tr>
+<tr>
+<td>2026-12-23</td>
+<td>CS</td>
+<td>합병</td>
+<td>상대회사 자산 174억원</td>
+<td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000204">보기</a></td>
+</tr>
+<tr>
+<td>2026-12-23</td>
+<td>AK홀딩스</td>
+<td>타법인 주식 취득</td>
+<td>-</td>
+<td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800700">보기</a></td>
+</tr>
+<tr>
+<td>2026-12-23</td>
+<td>삼부토건</td>
+<td>전환사채(CB)</td>
+<td>발행 총액 100억원</td>
+<td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000655">보기</a></td>
+</tr>
+<tr>
+<td>2026-12-24</td>
+<td>카카오</td>
+<td>분할</td>
+<td>-</td>
+<td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800117">보기</a></td>
+</tr>
+<tr>
+<td>2026-12-24</td>
+<td>SK</td>
+<td>주식교환·이전</td>
+<td>대상회사 자산 1,789억원</td>
+<td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000541">보기</a></td>
+</tr>
+<tr>
+<td>2026-12-24</td>
+<td>비앤비코리아</td>
+<td>IPO(공모)</td>
+<td>공모 총액 1,232억원</td>
+<td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000712">보기</a></td>
+</tr>
+<tr>
+<td>2026-12-25</td>
+<td>현대지에프홀딩스</td>
+<td>합병</td>
+<td>상대회사 자산 1조 2,251억원</td>
+<td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000100">보기</a></td>
+</tr>
+<tr>
+<td>2026-12-25</td>
+<td>바이오비쥬</td>
+<td>타법인 주식 취득</td>
+<td>취득금액 80억원</td>
+<td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000533">보기</a></td>
+</tr>
+<tr>
+<td>2026-12-25</td>
+<td>애드바이오텍</td>
+<td>타법인 주식 처분</td>
+<td>처분금액 80억원</td>
+<td><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000461">보기</a></td>
+</tr>
+</tbody>
+</table></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>공시 유형 묶음</th>
+<th>건수</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>실적·수주·주주환원</td>
+<td>233</td>
+</tr>
+<tr>
+<td>자본 거래(증자·감자·자사주·메자닌)</td>
+<td>143</td>
+</tr>
+<tr>
+<td>M&amp;A·지분·사업 양수도</td>
+<td>86</td>
+</tr>
+<tr>
+<td>구조 개편(합병·분할·주식교환)</td>
+<td>17</td>
+</tr>
+<tr>
+<td>부실·위험 신호</td>
+<td>4</td>
+</tr>
+<tr>
+<td>IPO</td>
+<td>4</td>
+</tr>
+</tbody>
+</table></div>
+<h2>5. 이번 주 뉴스 사례</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>날짜</th>
+<th>분야</th>
+<th>기사</th>
+<th>읽은 이론·제도</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2026-12-21</td>
+<td>재정·예산·복지</td>
+<td><a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE1ZX1Zidy1aWVpjRDVVcWtlSmpRWXItdENMRFNRRFE2RUNmcHhBSkhhcnhPcklCZ0MxRk5QV1RxNm1WWjZnYlZKYktjUkU3TmhON3dUVTlFNFpaM21KU3M1cWpmcDRXZzJsNExYM2JWS1VhNzQ?oc=5">김민석 “반도체 초과세수 활용해 국민소득 증대 대책 필요”</a></td>
+<td>정부 예산의 구조와 편성 절차</td>
+</tr>
+<tr>
+<td>2026-12-21</td>
+<td>무역·통상</td>
+<td><a href="https://www.yna.co.kr/view/AKR20261220020800003">산업부·코트라, 내년 수출바우처 역대 최대 949억원 지원</a></td>
+<td>비교우위와 관세의 경제학</td>
+</tr>
+<tr>
+<td>2026-12-21</td>
+<td>글로벌 기업</td>
+<td><a href="https://www.hankyung.com/article/2026122013201">엔비디아·MS·애플 이어 메타…LG '빅테크 동맹' 확대</a></td>
+<td>본원적 경쟁전략(원가우위·차별화·집중)</td>
+</tr>
+<tr>
+<td>2026-12-21</td>
+<td>실적</td>
+<td><a href="https://www.yna.co.kr/view/AKR20261219030100003">삼성전자 올해 영업익 70% 범용 D램서 번다…HBM은 한자릿수</a></td>
+<td>영업레버리지와 손익분기점</td>
+</tr>
+<tr>
+<td>2026-12-22</td>
+<td>거시경제</td>
+<td><a href="https://www.yna.co.kr/view/AKR20261221130000002">원/달러 환율, 반도체 수출 훈풍에 3거래일째 하락…1,332.4원</a></td>
+<td>기준금리와 통화정책 전달 경로</td>
+</tr>
+<tr>
+<td>2026-12-22</td>
+<td>재정·예산·복지</td>
+<td><a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxOeXlQbjBMRGNaeGJ3RVExS2gydy01OE5RWDhoY0xQbzV3TWVGN0oyUGN3eklxd2psTGg4NnE2NGFfT1RmaUZuVDA4NXI2aUlIYVJRZng2dUlCaE40bkJoQXJUSGxsOXdIelV0bEZLM2tSRFl4QU9yenQ5em5hcVdUWlRMVXZlR1pPbkxuUEVR?oc=5">부산 강서구 2027년도 예산안 최종 부결,“초유의 준예산 체제 돌입, 민생 직격탄 우려”</a></td>
+<td>정부 예산의 구조와 편성 절차</td>
+</tr>
+<tr>
+<td>2026-12-22</td>
+<td>글로벌 기업</td>
+<td><a href="https://www.yna.co.kr/view/AKR20261222060100009">오픈AI, 일부 고객에 미공개 최첨단 AI 모델 유료 제공</a></td>
+<td>본원적 경쟁전략(원가우위·차별화·집중)</td>
+</tr>
+<tr>
+<td>2026-12-22</td>
+<td>IPO·상장</td>
+<td><a href="https://www.hankyung.com/article/2026122244496">데스틴파워, 코스닥 상장 첫날 공모가 대비 183% 급등</a></td>
+<td>IPO 저평가(공모가 할인)</td>
+</tr>
+<tr>
+<td>2026-12-23</td>
+<td>글로벌 기업</td>
+<td><a href="https://www.hankyung.com/article/2026122366606">美 반도체통제법에 엔비디아 신용등급 강등…나스닥 1.08%↓ (뉴욕증시 브리핑)</a></td>
+<td>본원적 경쟁전략(원가우위·차별화·집중)</td>
+</tr>
+<tr>
+<td>2026-12-23</td>
+<td>자본정책·주주환원</td>
+<td><a href="https://www.yna.co.kr/view/AKR20261222154400017">펄어비스, 1천억원 규모 자사주 소각…"기업가치 제고"</a></td>
+<td>배당·자사주 정책</td>
+</tr>
+<tr>
+<td>2026-12-23</td>
+<td>거시경제</td>
+<td><a href="https://www.yna.co.kr/view/AKR20261222163900002">내년 1인당 GDP 5만달러 보인다…환율 1,388.7원 밑돌면 달성</a></td>
+<td>기준금리와 통화정책 전달 경로</td>
+</tr>
+<tr>
+<td>2026-12-23</td>
+<td>재정·예산·복지</td>
+<td><a href="https://news.google.com/rss/articles/CBMickFVX3lxTE5rVllsdEZrdDVoRy1LX3AxREVLaGx2WWROanR6V1RaNHVOU1hmQ3luNzIzYjViTk9LNkMwa1J1ZG1sVWR5T1cwbGptNXJ2cFA2WGY4ekY2UjkzNVFpTEUxQV9CZGROLUh4OTQ2RTlobklkdw?oc=5">경제회복지원금에 발목 잡힌 당진시 본예산안, 24일 결론날까?</a></td>
+<td>정부 예산의 구조와 편성 절차</td>
+</tr>
+<tr>
+<td>2026-12-24</td>
+<td>글로벌 기업</td>
+<td><a href="https://www.yna.co.kr/view/AKR20261224007751072">뉴욕증시, 기술주 강세에 반등…엔비디아 4%↑·앤트로픽 11%↑(종합)</a></td>
+<td>본원적 경쟁전략(원가우위·차별화·집중)</td>
+</tr>
+<tr>
+<td>2026-12-24</td>
+<td>거시경제</td>
+<td><a href="https://www.yna.co.kr/view/AKR20261223136000002">원/달러 환율, 코스피 반등에 소폭 하락…1,338.9원</a></td>
+<td>기준금리와 통화정책 전달 경로</td>
+</tr>
+<tr>
+<td>2026-12-24</td>
+<td>자본정책·주주환원</td>
+<td><a href="https://www.yna.co.kr/view/AKR20261223115900030">쏘카, 3년간 주당배당금 매년 20% 이상 확대 추진</a></td>
+<td>배당·자사주 정책</td>
+</tr>
+<tr>
+<td>2026-12-24</td>
+<td>재정·예산·복지</td>
+<td><a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE1yY1V3UmprUXQ5MjA2QzlycHFvOVRvRG16Wkt1T1VzcVJ5X0NhZVV3bUxDNl93d28xN2ZjZGk3Z2RrMGM1R01qOWdWWnNIRkphMkhWVThHOUJtNGlMWEdCNWV5M1JTY1BmUnNncS13?oc=5">日, 2027년도 예산안 151조7000억엔…역대 최대 규모</a></td>
+<td>정부 예산의 구조와 편성 절차</td>
+</tr>
+<tr>
+<td>2026-12-25</td>
+<td>글로벌 기업</td>
+<td><a href="https://www.hankyung.com/article/202612251664i">'빅쇼트' 버리, 브로드컴 샀다…“엔비디아 시대 저물면 최대 수혜”(월가 업&amp;다운)</a></td>
+<td>본원적 경쟁전략(원가우위·차별화·집중)</td>
+</tr>
+<tr>
+<td>2026-12-25</td>
+<td>재정·예산·복지</td>
+<td><a href="https://www.mk.co.kr/news/economy/12242659">국민연금, 내년 국내주식 비중 상한 24.8%…주식시장 영향은</a></td>
+<td>정부 예산의 구조와 편성 절차</td>
+</tr>
+<tr>
+<td>2026-12-25</td>
+<td>거시경제</td>
+<td><a href="https://www.yna.co.kr/view/AKR20261224128000002">원/달러 환율, 연휴 앞두고 1,330원대 중반 하락</a></td>
+<td>기준금리와 통화정책 전달 경로</td>
+</tr>
+<tr>
+<td>2026-12-25</td>
+<td>M&amp;A·지분거래</td>
+<td><a href="https://news.google.com/rss/articles/CBMid0FVX3lxTFBkY1FicURIdVBiMGw2WHVTd1JUWWZjQ2F5bUE1WUkxNGtsdzRMalRvRFJ3Z3g4STJPTm5fWXR0S0NKWUdSU3VQSjNZQWJ0Z1BaWUx6YVg4dzVLOEhuVkx5aTgwZkVuNExEbmNFcnRtQV9RTUxaWHFF?oc=5">SK스퀘어, 티맵 경영권 골드만삭스에 매각…AI·반도체 '선택과 집중' 가속</a></td>
+<td>M&amp;A 시너지와 승자의 저주</td>
+</tr>
+</tbody>
+</table></div>
+<h2>6. 이번 주 오늘의 기업</h2>
+<ul>
+<li>2026-12-21: 엘앤에프</li>
+<li>2026-12-22: SK이노베이션</li>
+<li>2026-12-23: S-Oil</li>
+<li>2026-12-24: LG화학</li>
+<li>2026-12-25: 롯데케미칼</li>
+</ul>
+<h2>7. 복습 퀴즈</h2>
+<p><strong>Q1.</strong> 엘앤에프의 2025년 영업이익률(영업이익 ÷ 매출)은 대략 얼마일까?</p>
+<ul>
+<li>A. -3.6%</li>
+<li>B. -7.3%</li>
+<li>C. -13.3%</li>
+<li>D. -17.5%</li>
+</ul>
+<details>
+<summary>정답 보기</summary>
+<p>정답 B. -7.3%. 매출 2조 1,549억원, 영업이익 -1,568억원 → -7.3%.</p>
+</details>
+<p><strong>Q2.</strong> 기준금리를 올렸을 때 일반적으로 기대되는 효과가 아닌 것은?</p>
+<ul>
+<li>A. 성장주 가치 하락 압력</li>
+<li>B. 원화 약세 압력</li>
+<li>C. 대출 감소</li>
+<li>D. 물가 상승 압력 완화</li>
+</ul>
+<details>
+<summary>정답 보기</summary>
+<p>정답 B. 원화 약세 압력. 금리 인상은 원화 자산의 매력을 높여 원화 강세(환율 하락) 쪽 압력을 준다.</p>
+</details>
+<p><strong>Q3.</strong> 자산총액이 얼마 이상이면 매출과 관계없이 중소기업이 아닐까?</p>
+<ul>
+<li>A. 5,000억원</li>
+<li>B. 1조원</li>
+<li>C. 3,000억원</li>
+<li>D. 1,000억원</li>
+</ul>
+<details>
+<summary>정답 보기</summary>
+<p>정답 A. 5,000억원. 중소기업기본법 시행령 제3조의 자산 상한 기준.</p>
+</details>
+<p><strong>Q4.</strong> 수요 탄력성 1, 공급 탄력성 3인 시장에서 세금을 매기면 소비자가 부담하는 비율은?</p>
+<ul>
+<li>A. 25%</li>
+<li>B. 50%</li>
+<li>C. 75%</li>
+<li>D. 100%</li>
+</ul>
+<details>
+<summary>정답 보기</summary>
+<p>정답 C. 75%. 소비자 부담 = 공급 탄력성 ÷ (수요 탄력성 + 공급 탄력성) = 3 ÷ 4 = 75%.</p>
+</details>
+<p><strong>Q5.</strong> 기준금리를 올렸을 때 일반적으로 기대되는 효과가 아닌 것은?</p>
+<ul>
+<li>A. 성장주 가치 하락 압력</li>
+<li>B. 원화 약세 압력</li>
+<li>C. 물가 상승 압력 완화</li>
+<li>D. 대출 감소</li>
+</ul>
+<details>
+<summary>정답 보기</summary>
+<p>정답 B. 원화 약세 압력. 금리 인상은 원화 자산의 매력을 높여 원화 강세(환율 하락) 쪽 압력을 준다.</p>
+</details>
+<p><strong>Q6.</strong> 소규모합병으로 주주총회를 이사회 승인으로 갈음하려면, 존속회사가 내주는 신주(이전하는 자기주식 포함)가 발행주식총수의 몇 % 이하여야 할까?</p>
+<ul>
+<li>A. 30%</li>
+<li>B. 10%</li>
+<li>C. 20%</li>
+<li>D. 5%</li>
+</ul>
+<details>
+<summary>정답 보기</summary>
+<p>정답 B. 10%. 상법 제527조의3. 2015년 개정으로 5%에서 10%로 넓어졌다. 합병교부금 등이 순자산의 5%를 넘으면 소규모합병을 쓸 수 없다.</p>
+</details>
+<p><strong>Q7.</strong> 기준금리를 올렸을 때 일반적으로 기대되는 효과가 아닌 것은?</p>
+<ul>
+<li>A. 원화 약세 압력</li>
+<li>B. 물가 상승 압력 완화</li>
+<li>C. 성장주 가치 하락 압력</li>
+<li>D. 대출 감소</li>
+</ul>
+<details>
+<summary>정답 보기</summary>
+<p>정답 A. 원화 약세 압력. 금리 인상은 원화 자산의 매력을 높여 원화 강세(환율 하락) 쪽 압력을 준다.</p>
+</details>
+<p><strong>Q8.</strong> 다른 회사 지분 25%를 샀고 이사 선임권 같은 특별한 약정은 없다. 일반적인 회계처리는?</p>
+<ul>
+<li>A. 지분법</li>
+<li>B. 원가법</li>
+<li>C. FVPL 금융자산</li>
+<li>D. 연결</li>
+</ul>
+<details>
+<summary>정답 보기</summary>
+<p>정답 A. 지분법. 20% 이상이면 유의적 영향력이 있는 것으로 본다(K-IFRS 1028).</p>
+</details>
+<h2>8. 주말 과제</h2>
+<p>이번 주 사례 중 하나(공시든 뉴스든)를 골라 여섯 줄로 정리해 보세요. 입사 후 보고서 첫 장이 이 구조입니다.</p>
+<ol>
+<li>무슨 일인가(한 문장)</li>
+<li>왜 했을까(전략·마케팅·재무 중 어떤 의도인가)</li>
+<li>어떤 이론으로 설명되나(이번 주 이론 수업 중 하나를 골라 적용)</li>
+<li>숫자로 보면(회사 규모 대비 크기, 이익·현금흐름 영향)</li>
+<li>회계·세법·상법으로 보면(어떤 기준서와 조문이 걸리고, 그 규정은 왜 생겼나)</li>
+<li>내가 담당자라면 다음에 무엇을 하겠나</li>
+</ol>
+</main>
+</body>
+</html>
