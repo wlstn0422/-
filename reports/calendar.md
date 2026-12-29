@@ -10,10 +10,11 @@
 | <span class="off">6</span> | [7](daily/2026/2026-12-07.md) | [8](daily/2026/2026-12-08.md) | [9](daily/2026/2026-12-09.md) | [10](daily/2026/2026-12-10.md) | [11](daily/2026/2026-12-11.md) | <span class="off">12</span><br>[복습](weekly/2026-W50.md) |
 | <span class="off">13</span> | [14](daily/2026/2026-12-14.md) | <span class="off">15</span> | [16](daily/2026/2026-12-16.md) | [17](daily/2026/2026-12-17.md) | [18](daily/2026/2026-12-18.md) | <span class="off">19</span><br>[복습](weekly/2026-W51.md) |
 | <span class="off">20</span> | [21](daily/2026/2026-12-21.md) | [22](daily/2026/2026-12-22.md) | [23](daily/2026/2026-12-23.md) | [24](daily/2026/2026-12-24.md) | [25](daily/2026/2026-12-25.md) | <span class="off">26</span><br>[복습](weekly/2026-W52.md) |
-| <span class="off">27</span> | **[28](daily/2026/2026-12-28.md)** | <span class="off">29</span> | <span class="off">30</span> | <span class="off">31</span> |   |   |
+| <span class="off">27</span> | [28](daily/2026/2026-12-28.md) | **[29](daily/2026/2026-12-29.md)** | <span class="off">30</span> | <span class="off">31</span> |   |   |
 
 <details markdown="1"><summary>12월 노트 한 줄 요약</summary>
 
+- [29일(화)](daily/2026/2026-12-29.md): 1330원대 후반 등락하던 환율 美 쿠바 공습 소식에 상승세원·달러 환율이 28일 미국의 쿠바 공습 소식에 1340원 선을 넘었다.
 - [28일(월)](daily/2026/2026-12-28.md): 두산로보틱스, CES서 엔비디아 손잡고 AI 연마 로봇 첫 공개
 - [25일(금)](daily/2026/2026-12-25.md): 싱가포르 당국이 엔비디아의 인공지능(AI) 반도체 밀수 의혹과 관련해 메가스피드를 기소한다.
 - [24일(목)](daily/2026/2026-12-24.md): 뉴욕증시, 기술주 강세에 반등…엔비디아 4%↑·앤트로픽 11%↑
