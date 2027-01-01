@@ -2,6 +2,23 @@
 
 날짜를 누르면 그날의 노트가 열린다. 굵게 표시된 날짜가 가장 최근 노트이고, 토요일의 '복습'은 한 주를 정리한 주간 복습 노트이다.
 
+## 2027년 1월
+
+| 일 | 월 | 화 | 수 | 목 | 금 | 토 |
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|   |   |   |   |   | **[1](daily/2027/2027-01-01.md)** | <span class="off">2</span> |
+| <span class="off">3</span> | <span class="off">4</span> | <span class="off">5</span> | <span class="off">6</span> | <span class="off">7</span> | <span class="off">8</span> | <span class="off">9</span> |
+| <span class="off">10</span> | <span class="off">11</span> | <span class="off">12</span> | <span class="off">13</span> | <span class="off">14</span> | <span class="off">15</span> | <span class="off">16</span> |
+| <span class="off">17</span> | <span class="off">18</span> | <span class="off">19</span> | <span class="off">20</span> | <span class="off">21</span> | <span class="off">22</span> | <span class="off">23</span> |
+| <span class="off">24</span> | <span class="off">25</span> | <span class="off">26</span> | <span class="off">27</span> | <span class="off">28</span> | <span class="off">29</span> | <span class="off">30</span> |
+| <span class="off">31</span> |   |   |   |   |   |   |
+
+<details markdown="1"><summary>1월 노트 한 줄 요약</summary>
+
+- [1일(금)](daily/2027/2027-01-01.md): 지난해 한국 수출이 1조2천억달러에 육박하는 실적을 내며 역대 최대 기록을 달성했다.
+
+</details>
+
 ## 2026년 12월
 
 | 일 | 월 | 화 | 수 | 목 | 금 | 토 |
@@ -10,7 +27,7 @@
 | <span class="off">6</span> | [7](daily/2026/2026-12-07.md) | [8](daily/2026/2026-12-08.md) | [9](daily/2026/2026-12-09.md) | [10](daily/2026/2026-12-10.md) | [11](daily/2026/2026-12-11.md) | <span class="off">12</span><br>[복습](weekly/2026-W50.md) |
 | <span class="off">13</span> | [14](daily/2026/2026-12-14.md) | <span class="off">15</span> | [16](daily/2026/2026-12-16.md) | [17](daily/2026/2026-12-17.md) | [18](daily/2026/2026-12-18.md) | <span class="off">19</span><br>[복습](weekly/2026-W51.md) |
 | <span class="off">20</span> | [21](daily/2026/2026-12-21.md) | [22](daily/2026/2026-12-22.md) | [23](daily/2026/2026-12-23.md) | [24](daily/2026/2026-12-24.md) | [25](daily/2026/2026-12-25.md) | <span class="off">26</span><br>[복습](weekly/2026-W52.md) |
-| <span class="off">27</span> | [28](daily/2026/2026-12-28.md) | [29](daily/2026/2026-12-29.md) | [30](daily/2026/2026-12-30.md) | **[31](daily/2026/2026-12-31.md)** |   |   |
+| <span class="off">27</span> | [28](daily/2026/2026-12-28.md) | [29](daily/2026/2026-12-29.md) | [30](daily/2026/2026-12-30.md) | [31](daily/2026/2026-12-31.md) |   |   |
 
 <details markdown="1"><summary>12월 노트 한 줄 요약</summary>
 
