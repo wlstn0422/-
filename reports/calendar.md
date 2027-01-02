@@ -6,7 +6,7 @@
 
 | 일 | 월 | 화 | 수 | 목 | 금 | 토 |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|   |   |   |   |   | **[1](daily/2027/2027-01-01.md)** | <span class="off">2</span> |
+|   |   |   |   |   | **[1](daily/2027/2027-01-01.md)** | <span class="off">2</span><br>[복습](weekly/2026-W53.md) |
 | <span class="off">3</span> | <span class="off">4</span> | <span class="off">5</span> | <span class="off">6</span> | <span class="off">7</span> | <span class="off">8</span> | <span class="off">9</span> |
 | <span class="off">10</span> | <span class="off">11</span> | <span class="off">12</span> | <span class="off">13</span> | <span class="off">14</span> | <span class="off">15</span> | <span class="off">16</span> |
 | <span class="off">17</span> | <span class="off">18</span> | <span class="off">19</span> | <span class="off">20</span> | <span class="off">21</span> | <span class="off">22</span> | <span class="off">23</span> |
@@ -81,6 +81,7 @@
 
 ## 주간 복습
 
+- [2027년 1월 2일 주간 복습](weekly/2026-W53.md)
 - [2026년 12월 26일 주간 복습](weekly/2026-W52.md)
 - [2026년 12월 19일 주간 복습](weekly/2026-W51.md)
 - [2026년 12월 12일 주간 복습](weekly/2026-W50.md)
